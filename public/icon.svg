@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" rx="14" fill="#0b3b2e"/>
+  <path d="M32 8 54 30 32 52 10 30z" fill="none" stroke="#e5c88a" stroke-width="2" opacity=".65"/>
+  <path d="M32 16 46 30 32 44 18 30z" fill="none" stroke="#e5c88a" stroke-width="1.5" opacity=".45"/>
+  <text x="32" y="39" text-anchor="middle" font-family="serif" font-size="24" font-weight="bold" fill="#e5c88a">ن</text>
+</svg>

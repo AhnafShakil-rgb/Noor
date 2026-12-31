@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <radialGradient id="g" cx="15%" cy="20%" r="90%"><stop offset="0%" stop-color="#125c46"/><stop offset="60%" stop-color="#0b3b2e"/><stop offset="100%" stop-color="#06231c"/></radialGradient>
+    <pattern id="p" width="80" height="80" patternUnits="userSpaceOnUse"><path d="M40 0 80 40 40 80 0 40z" fill="none" stroke="#e5c88a" stroke-opacity=".16" stroke-width="1"/><circle cx="40" cy="40" r="5" fill="none" stroke="#e5c88a" stroke-opacity=".16"/></pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#g)"/>
+  <rect width="1200" height="630" fill="url(#p)"/>
+  <text x="100" y="245" font-family="serif" font-size="92" fill="#e5c88a" direction="rtl" text-anchor="end">نور القرآن</text>
+  <text x="100" y="335" font-family="system-ui, sans-serif" font-size="64" font-weight="700" fill="#ffffff">Noor al-Quran</text>
+  <text x="100" y="400" font-family="system-ui, sans-serif" font-size="28" fill="#d6e4dc">Read Quran Online · Verified Quotes · Authentic Hadith · Duas</text>
+  <text x="100" y="465" font-family="system-ui, sans-serif" font-size="22" fill="#e5c88a">100% FREE · NO LOGIN · ARABIC · ENGLISH · BENGALI</text>
+</svg>

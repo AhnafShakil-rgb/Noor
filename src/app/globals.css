@@ -1,0 +1,121 @@
+@import "tailwindcss";
+
+@theme {
+  --color-emerald-950: #06231c;
+  --color-emerald-900: #0b3b2e;
+  --color-emerald-800: #10523f;
+  --color-emerald-700: #166b52;
+  --color-emerald-600: #1d8768;
+  --color-emerald-500: #27a47f;
+  --color-gold-100: #faf3e2;
+  --color-gold-300: #e5c88a;
+  --color-gold-500: #c8a155;
+  --color-gold-600: #a9833c;
+  --color-ink: #17201d;
+  --color-paper: #fbfaf6;
+  --font-arabic: "Amiri Quran", "Amiri", "Scheherazade New", "Traditional Arabic", serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-bengali: "Noto Sans Bengali", "Inter", sans-serif;
+}
+
+:root {
+  --bg: #fbfaf6;
+  --surface: #ffffff;
+  --surface-2: #f3f1e9;
+  --text: #17201d;
+  --muted: #5b675f;
+  --border: #e5e2d7;
+  --accent: #0b3b2e;
+  --accent-soft: #e7f1ec;
+  --gold: #c8a155;
+}
+
+.dark {
+  --bg: #0e1513;
+  --surface: #16211d;
+  --surface-2: #1d2b26;
+  --text: #ecf1ec;
+  --muted: #a2b2aa;
+  --border: #2a3a34;
+  --accent: #e5c88a;
+  --accent-soft: #1d3029;
+  --gold: #e5c88a;
+}
+
+html { scroll-behavior: smooth; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+.bn { font-family: var(--font-bengali); }
+.arabic {
+  font-family: var(--font-arabic);
+  direction: rtl;
+  unicode-bidi: isolate;
+  line-height: 2.15;
+  letter-spacing: 0;
+}
+.surface { background: var(--surface); border: 1px solid var(--border); }
+.surface-2 { background: var(--surface-2); }
+.muted { color: var(--muted); }
+.border-subtle { border-color: var(--border); }
+.text-accent { color: var(--accent); }
+.accent-soft { background: var(--accent-soft); }
+
+.geometric-bg {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%23c8a155' stroke-opacity='.13' stroke-width='1'%3E%3Cpath d='M40 0 80 40 40 80 0 40z'/%3E%3Cpath d='M40 12 68 40 40 68 12 40z'/%3E%3Ccircle cx='40' cy='40' r='6'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.hero-grad {
+  background: radial-gradient(circle at 15% 20%, #125c46 0%, #0b3b2e 55%, #06231c 100%);
+}
+
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: .5rem;
+  border-radius: .75rem; padding: .65rem 1.1rem; font-weight: 600; font-size: .9rem;
+  transition: transform .15s ease, background .15s ease, border-color .15s ease, box-shadow .15s ease;
+  border: 1px solid var(--border); background: var(--surface); color: var(--text);
+  cursor: pointer; text-decoration: none;
+}
+.btn:hover { transform: translateY(-1px); box-shadow: 0 4px 14px rgba(0,0,0,.07); }
+.btn-primary { background: #0b3b2e; border-color: #0b3b2e; color: #fff; }
+.btn-primary:hover { background: #10523f; }
+.btn-gold { background: #c8a155; border-color: #c8a155; color: #17201d; }
+.btn-gold:hover { background: #d8b468; }
+.btn-ghost { background: transparent; border-color: transparent; }
+.btn-ghost:hover { background: var(--surface-2); }
+.btn-sm { padding: .4rem .75rem; font-size: .8rem; border-radius: .6rem; }
+
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: 1rem; }
+.card-hover { transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease; }
+.card-hover:hover { transform: translateY(-2px); box-shadow: 0 10px 30px rgba(11,59,46,.08); border-color: #c8a15555; }
+
+.chip {
+  display: inline-flex; align-items: center; gap: .35rem; padding: .3rem .7rem;
+  border-radius: 999px; font-size: .78rem; font-weight: 600;
+  background: var(--accent-soft); color: var(--accent); border: 1px solid var(--border);
+  text-decoration: none;
+}
+.chip:hover { border-color: #c8a155; }
+
+.input {
+  width: 100%; border-radius: .75rem; border: 1px solid var(--border);
+  background: var(--surface); color: var(--text); padding: .65rem .9rem; font-size: .92rem;
+}
+.input:focus { outline: 2px solid #c8a15588; border-color: #c8a155; }
+
+.section-title { font-size: clamp(1.45rem, 3vw, 2rem); font-weight: 700; letter-spacing: -.02em; }
+.kicker { font-size: .75rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #c8a155; }
+
+.prose-islamic h2 { font-size: 1.5rem; font-weight: 700; margin: 2rem 0 .75rem; letter-spacing: -.01em; }
+.prose-islamic h3 { font-size: 1.2rem; font-weight: 650; margin: 1.5rem 0 .5rem; }
+.prose-islamic p { margin: 0 0 1rem; line-height: 1.85; color: var(--text); }
+.prose-islamic ul { list-style: disc; padding-left: 1.4rem; margin: 0 0 1.25rem; }
+.prose-islamic li { line-height: 1.8; margin-bottom: .35rem; }
+
+.reader-ar { font-family: var(--font-arabic); line-height: 2.3; }
+[dir="rtl"] .rtl-flip { transform: scaleX(-1); }
+
+::selection { background: #c8a15555; }

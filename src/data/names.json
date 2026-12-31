@@ -1,0 +1,794 @@
+[
+  {
+    "number": 1,
+    "arabic": "ٱلرَّحْمَٰنُ",
+    "transliteration": "Ar-Rahman",
+    "english": "The Entirely Merciful",
+    "bengali": "পরম করুণাময়, সর্বব্যাপী রহমতবান",
+    "reference": "Qur'an 1:1"
+  },
+  {
+    "number": 2,
+    "arabic": "ٱلرَّحِيمُ",
+    "transliteration": "Ar-Rahim",
+    "english": "The Especially Merciful",
+    "bengali": "অতি দয়ালু, মুমিনদের প্রতি বিশেষ রহমশীল",
+    "reference": "Qur'an 1:1"
+  },
+  {
+    "number": 3,
+    "arabic": "ٱلْمَلِكُ",
+    "transliteration": "Al-Malik",
+    "english": "The King, the Sovereign",
+    "bengali": "মালিক, সার্বভৌম অধিপতি",
+    "reference": "Qur'an 59:23"
+  },
+  {
+    "number": 4,
+    "arabic": "ٱلْقُدُّوسُ",
+    "transliteration": "Al-Quddus",
+    "english": "The Most Holy, the Pure",
+    "bengali": "পবিত্রতম, সব দোষ থেকে মুক্ত",
+    "reference": "Qur'an 59:23"
+  },
+  {
+    "number": 5,
+    "arabic": "ٱلسَّلَامُ",
+    "transliteration": "As-Salam",
+    "english": "The Source of Peace, the Flawless",
+    "bengali": "শান্তিদাতা, নিরাপত্তাদাতা ও সব ত্রুটিমুক্ত",
+    "reference": "Qur'an 59:23"
+  },
+  {
+    "number": 6,
+    "arabic": "ٱلْمُؤْمِنُ",
+    "transliteration": "Al-Mu'min",
+    "english": "The Giver of Faith and Security",
+    "bengali": "ঈমানদাতা ও নিরাপত্তা প্রদানকারী",
+    "reference": "Qur'an 59:23"
+  },
+  {
+    "number": 7,
+    "arabic": "ٱلْمُهَيْمِنُ",
+    "transliteration": "Al-Muhaymin",
+    "english": "The Guardian, the Overseer",
+    "bengali": "রক্ষক, তত্ত্বাবধায়ক ও সর্বকর্তৃত্ববান",
+    "reference": "Qur'an 59:23"
+  },
+  {
+    "number": 8,
+    "arabic": "ٱلْعَزِيزُ",
+    "transliteration": "Al-Aziz",
+    "english": "The Exalted in Might",
+    "bengali": "পরাক্রমশালী, অনুপম ক্ষমতাবান",
+    "reference": "Qur'an 59:23"
+  },
+  {
+    "number": 9,
+    "arabic": "ٱلْجَبَّارُ",
+    "transliteration": "Al-Jabbar",
+    "english": "The Compeller, the Omnipotent",
+    "bengali": "প্রতাপশালী, সবকিছুকে বশীভূতকারী",
+    "reference": "Qur'an 59:23"
+  },
+  {
+    "number": 10,
+    "arabic": "ٱلْمُتَكَبِّرُ",
+    "transliteration": "Al-Mutakabbir",
+    "english": "The Supreme, the Possessor of Grandeur",
+    "bengali": "সর্বোচ্চ মহিমান্বিত, সব মর্যাদার অধিকারী",
+    "reference": "Qur'an 59:23"
+  },
+  {
+    "number": 11,
+    "arabic": "ٱلْخَٰلِقُ",
+    "transliteration": "Al-Khaliq",
+    "english": "The Creator",
+    "bengali": "স্রষ্টা, সবকিছুর উৎপাদক",
+    "reference": "Qur'an 59:24"
+  },
+  {
+    "number": 12,
+    "arabic": "ٱلْبَارِئُ",
+    "transliteration": "Al-Bari'",
+    "english": "The Originator, the Inventor",
+    "bengali": "উদ্ভাবক, অভাবহীনভাবে সৃষ্টি করেন",
+    "reference": "Qur'an 59:24"
+  },
+  {
+    "number": 13,
+    "arabic": "ٱلْمُصَوِّرُ",
+    "transliteration": "Al-Musawwir",
+    "english": "The Fashioner, the Shaper",
+    "bengali": "রূপকার, আকারদাতা",
+    "reference": "Qur'an 59:24"
+  },
+  {
+    "number": 14,
+    "arabic": "ٱلْغَفَّارُ",
+    "transliteration": "Al-Ghaffar",
+    "english": "The Repeatedly Forgiving",
+    "bengali": "বারবার ক্ষমাকারী, পাপ ঢেকে দেওয়া",
+    "reference": "Qur'an 38:66"
+  },
+  {
+    "number": 15,
+    "arabic": "ٱلْقَهَّارُ",
+    "transliteration": "Al-Qahhar",
+    "english": "The Subduer, the Conqueror",
+    "bengali": "সবকিছুকে বশীভূতকারী, বিজয়ী",
+    "reference": "Qur'an 12:39"
+  },
+  {
+    "number": 16,
+    "arabic": "ٱلْوَهَّابُ",
+    "transliteration": "Al-Wahhab",
+    "english": "The Bestower, the Great Giver",
+    "bengali": "মহাদাতা, অনুগ্রহ প্রদানকারী",
+    "reference": "Qur'an 38:9"
+  },
+  {
+    "number": 17,
+    "arabic": "ٱلرَّزَّاقُ",
+    "transliteration": "Ar-Razzaq",
+    "english": "The Provider, the Sustainer",
+    "bengali": "রিজিকদাতা, জীবিকা প্রদানকারী",
+    "reference": "Qur'an 51:58"
+  },
+  {
+    "number": 18,
+    "arabic": "ٱلْفَتَّاحُ",
+    "transliteration": "Al-Fattah",
+    "english": "The Opener, the Victory-Giver",
+    "bengali": "উন্মোচনকারী, সাহায্য ও বিজয়দাতা",
+    "reference": "Qur'an 34:26"
+  },
+  {
+    "number": 19,
+    "arabic": "ٱلْعَلِيمُ",
+    "transliteration": "Al-'Alim",
+    "english": "The All-Knowing",
+    "bengali": "সর্বজ্ঞ, সবকিছুর পূর্ণ জ্ঞাতা",
+    "reference": "Qur'an 2:32"
+  },
+  {
+    "number": 20,
+    "arabic": "ٱلْقَابِضُ",
+    "transliteration": "Al-Qabid",
+    "english": "The Restrainer, the Withholder",
+    "bengali": "সংকোচনকারী, যাঁর ইচ্ছায় রিজিক কমে বা বাধা আসে",
+    "reference": ""
+  },
+  {
+    "number": 21,
+    "arabic": "ٱلْبَاسِطُ",
+    "transliteration": "Al-Basit",
+    "english": "The Expander, the Generous Provider",
+    "bengali": "প্রসারণকারী, উদারভাবে রিজিক বাড়িয়ে দেওয়া",
+    "reference": ""
+  },
+  {
+    "number": 22,
+    "arabic": "ٱلْخَافِضُ",
+    "transliteration": "Al-Khafid",
+    "english": "The Abaser, the Humbler",
+    "bengali": "অবনমনকারী, যাকে ইচ্ছা নত করেন",
+    "reference": ""
+  },
+  {
+    "number": 23,
+    "arabic": "ٱلرَّافِعُ",
+    "transliteration": "Ar-Rafi'",
+    "english": "The Exalter, the Raiser of Ranks",
+    "bengali": "উন্নতিকারী, মর্যাদা বর্ধনকারী",
+    "reference": ""
+  },
+  {
+    "number": 24,
+    "arabic": "ٱلْمُعِزُّ",
+    "transliteration": "Al-Mu'izz",
+    "english": "The Bestower of Honor",
+    "bengali": "সম্মানদাতা, যাকে ইচ্ছা মর্যাদাবান করেন",
+    "reference": ""
+  },
+  {
+    "number": 25,
+    "arabic": "ٱلْمُذِلُّ",
+    "transliteration": "Al-Mudhill",
+    "english": "The Giver of Dishonor",
+    "bengali": "অপমানদাতা, যাকে ইচ্ছা লাঞ্ছিত করেন",
+    "reference": ""
+  },
+  {
+    "number": 26,
+    "arabic": "ٱلسَّمِيعُ",
+    "transliteration": "As-Sami'",
+    "english": "The All-Hearing",
+    "bengali": "সর্বশ্রোতা, প্রতিটি কথা শোনেন",
+    "reference": "Qur'an 2:127"
+  },
+  {
+    "number": 27,
+    "arabic": "ٱلْبَصِيرُ",
+    "transliteration": "Al-Basir",
+    "english": "The All-Seeing",
+    "bengali": "সর্বদ্রষ্টা, সবকিছু দেখেন",
+    "reference": "Qur'an 17:1"
+  },
+  {
+    "number": 28,
+    "arabic": "ٱلْحَكَمُ",
+    "transliteration": "Al-Hakam",
+    "english": "The Judge, the Arbiter",
+    "bengali": "বিচারক, সিদ্ধান্তদাতা",
+    "reference": "Qur'an 22:69"
+  },
+  {
+    "number": 29,
+    "arabic": "ٱلْعَدْلُ",
+    "transliteration": "Al-'Adl",
+    "english": "The Just",
+    "bengali": "ন্যায়বিচারক, সুবিচারকারী",
+    "reference": ""
+  },
+  {
+    "number": 30,
+    "arabic": "ٱللَّطِيفُ",
+    "transliteration": "Al-Latif",
+    "english": "The Subtly Kind, the All-Gracious",
+    "bengali": "সূক্ষ্মদর্শী, কোমল ও দয়ালু",
+    "reference": "Qur'an 6:103"
+  },
+  {
+    "number": 31,
+    "arabic": "ٱلْخَبِيرُ",
+    "transliteration": "Al-Khabir",
+    "english": "The All-Aware",
+    "bengali": "সর্ববিষয়ে অবগত, সূক্ষ্ম জ্ঞাতা",
+    "reference": "Qur'an 6:18"
+  },
+  {
+    "number": 32,
+    "arabic": "ٱلْحَلِيمُ",
+    "transliteration": "Al-Halim",
+    "english": "The Most Forbearing",
+    "bengali": "সহনশীল, ধৈর্য্যবান, ক্রোধে অনিয়ন্ত্রিত নন",
+    "reference": "Qur'an 2:235"
+  },
+  {
+    "number": 33,
+    "arabic": "ٱلْعَظِيمُ",
+    "transliteration": "Al-'Azim",
+    "english": "The Most Great",
+    "bengali": "সর্বমহান, মহিমান্বিত",
+    "reference": "Qur'an 2:255"
+  },
+  {
+    "number": 34,
+    "arabic": "ٱلْغَفُورُ",
+    "transliteration": "Al-Ghafur",
+    "english": "The Ever-Forgiving",
+    "bengali": "ক্ষমাশীল, পাপ মোচনকারী",
+    "reference": "Qur'an 2:173"
+  },
+  {
+    "number": 35,
+    "arabic": "ٱلشَّكُورُ",
+    "transliteration": "Ash-Shakur",
+    "english": "The Most Grateful, the Rewarder of Thanks",
+    "bengali": "কৃতজ্ঞতা গ্রহণকারী, সওয়াব বহুগুণে বৃদ্ধিকারী",
+    "reference": ""
+  },
+  {
+    "number": 36,
+    "arabic": "ٱلْعَلِيُّ",
+    "transliteration": "Al-'Ali",
+    "english": "The Most High",
+    "bengali": "সর্বোচ্চ, সবকিছুর ওপর উন্নত",
+    "reference": "Qur'an 31:30"
+  },
+  {
+    "number": 37,
+    "arabic": "ٱلْكَبِيرُ",
+    "transliteration": "Al-Kabir",
+    "english": "The Most Great, the Grand",
+    "bengali": "মহত্তম, সবকিছুতে বৃহৎ",
+    "reference": "Qur'an 13:9"
+  },
+  {
+    "number": 38,
+    "arabic": "ٱلْحَفِيظُ",
+    "transliteration": "Al-Hafiz",
+    "english": "The Preserver, the Protector",
+    "bengali": "রক্ষক, সংরক্ষক ও তত্ত্বাবধায়ক",
+    "reference": "Qur'an 11:57"
+  },
+  {
+    "number": 39,
+    "arabic": "ٱلْمُقِيتُ",
+    "transliteration": "Al-Muqit",
+    "english": "The Nourisher, the Sustainer",
+    "bengali": "পোষণকারী, রিজিক প্রদানকারী",
+    "reference": ""
+  },
+  {
+    "number": 40,
+    "arabic": "ٱلْحَسِيبُ",
+    "transliteration": "Al-Hasib",
+    "english": "The Bringer of Judgment, the Reckoner",
+    "bengali": "হিসাব গ্রহণকারী, সব আমলের হিসাব রাখেন",
+    "reference": ""
+  },
+  {
+    "number": 41,
+    "arabic": "ٱلْجَلِيلُ",
+    "transliteration": "Al-Jalil",
+    "english": "The Majestic",
+    "bengali": "মহিমাময়, মর্যাদাশীল",
+    "reference": ""
+  },
+  {
+    "number": 42,
+    "arabic": "ٱلْكَرِيمُ",
+    "transliteration": "Al-Karim",
+    "english": "The Noble, the Generous",
+    "bengali": "উদার, দানশীল ও সম্মানিত",
+    "reference": "Qur'an 27:40"
+  },
+  {
+    "number": 43,
+    "arabic": "ٱلرَّقِيبُ",
+    "transliteration": "Ar-Raqib",
+    "english": "The Watchful, the Observer",
+    "bengali": "পর্যবেক্ষক, সব আমল নজরে রাখেন",
+    "reference": "Qur'an 5:117"
+  },
+  {
+    "number": 44,
+    "arabic": "ٱلْمُجِيبُ",
+    "transliteration": "Al-Mujib",
+    "english": "The Responsive, the Answerer of Prayers",
+    "bengali": "প্রার্থনা কবুলকারী, উত্তরদাতা",
+    "reference": "Qur'an 11:61"
+  },
+  {
+    "number": 45,
+    "arabic": "ٱلْوَاسِعُ",
+    "transliteration": "Al-Wasi'",
+    "english": "The All-Encompassing, the Vast",
+    "bengali": "সর্বব্যাপী, সীমাহীন বিশাল",
+    "reference": "Qur'an 2:268"
+  },
+  {
+    "number": 46,
+    "arabic": "ٱلْحَكِيمُ",
+    "transliteration": "Al-Hakim",
+    "english": "The All-Wise",
+    "bengali": "সর্বজ্ঞানী, প্রজ্ঞাময়",
+    "reference": "Qur'an 2:129"
+  },
+  {
+    "number": 47,
+    "arabic": "ٱلْوَدُودُ",
+    "transliteration": "Al-Wadud",
+    "english": "The Loving, the Affectionate",
+    "bengali": "প্রেমময়, স্নেহশীল, অন্তর জুড়ে ভালোবাসেন",
+    "reference": "Qur'an 11:90"
+  },
+  {
+    "number": 48,
+    "arabic": "ٱلْمَجِيدُ",
+    "transliteration": "Al-Majid",
+    "english": "The Glorious, the Illustrious",
+    "bengali": "গৌরবান্বিত, মহিমাশালী",
+    "reference": "Qur'an 11:73"
+  },
+  {
+    "number": 49,
+    "arabic": "ٱلْبَاعِثُ",
+    "transliteration": "Al-Ba'ith",
+    "english": "The Resurrector, the Sender",
+    "bengali": "পুনরুত্থানকারী, কিয়ামতে জীবিত করেন",
+    "reference": ""
+  },
+  {
+    "number": 50,
+    "arabic": "ٱلشَّهِيدُ",
+    "transliteration": "Ash-Shahid",
+    "english": "The Witness",
+    "bengali": "সাক্ষী, সবকিছুর প্রত্যক্ষ দ্রষ্টা",
+    "reference": "Qur'an 4:166"
+  },
+  {
+    "number": 51,
+    "arabic": "ٱلْحَقُّ",
+    "transliteration": "Al-Haqq",
+    "english": "The Truth, the Reality",
+    "bengali": "সত্য, একমাত্র বাস্তব সত্তা",
+    "reference": "Qur'an 6:62"
+  },
+  {
+    "number": 52,
+    "arabic": "ٱلْوَكِيلُ",
+    "transliteration": "Al-Wakil",
+    "english": "The Trustee, the Disposer of Affairs",
+    "bengali": "বিশ্বস্ত অভিভাবক, ভরসাস্থল ও কামিয়াবীদানকারী",
+    "reference": "Qur'an 3:173"
+  },
+  {
+    "number": 53,
+    "arabic": "ٱلْقَوِيُّ",
+    "transliteration": "Al-Qawi",
+    "english": "The Strong, the Powerful",
+    "bengali": "শক্তিশালী, অজেয় শক্তির অধিকারী",
+    "reference": "Qur'an 22:40"
+  },
+  {
+    "number": 54,
+    "arabic": "ٱلْمَتِينُ",
+    "transliteration": "Al-Matin",
+    "english": "The Firm, the Steadfast",
+    "bengali": "দৃঢ়, অটল ও সুদৃঢ় শক্তিমান",
+    "reference": "Qur'an 51:58"
+  },
+  {
+    "number": 55,
+    "arabic": "ٱلْوَلِيُّ",
+    "transliteration": "Al-Wali",
+    "english": "The Protecting Friend, the Helper",
+    "bengali": "বন্ধু, সাহায্যকারী ও অভিভাবক",
+    "reference": "Qur'an 42:28"
+  },
+  {
+    "number": 56,
+    "arabic": "ٱلْحَمِيدُ",
+    "transliteration": "Al-Hamid",
+    "english": "The All-Praiseworthy",
+    "bengali": "সর্বপ্রশংসিত, সকল প্রশংসার যোগ্য",
+    "reference": "Qur'an 31:26"
+  },
+  {
+    "number": 57,
+    "arabic": "ٱلْمُحْصِي",
+    "transliteration": "Al-Muhsi",
+    "english": "The Reckoner, the Counter of All Things",
+    "bengali": "গণনাকারী, সবকিছুর হিসাব রাখেন",
+    "reference": ""
+  },
+  {
+    "number": 58,
+    "arabic": "ٱلْمُبْدِئُ",
+    "transliteration": "Al-Mubdi'",
+    "english": "The Originator, the Initiator",
+    "bengali": "প্রথম সৃষ্টিকারী, সৃষ্টির উদ্ভবকারী",
+    "reference": ""
+  },
+  {
+    "number": 59,
+    "arabic": "ٱلْمُعِيدُ",
+    "transliteration": "Al-Mu'id",
+    "english": "The Restorer, the Reinstater",
+    "bengali": "পুনঃসৃষ্টিকারী, সবকিছু ফিরিয়ে আনেন",
+    "reference": ""
+  },
+  {
+    "number": 60,
+    "arabic": "ٱلْمُحْيِي",
+    "transliteration": "Al-Muhyi",
+    "english": "The Giver of Life",
+    "bengali": "জীবনদাতা, প্রাণ দান করেন",
+    "reference": ""
+  },
+  {
+    "number": 61,
+    "arabic": "ٱلْمُمِيتُ",
+    "transliteration": "Al-Mumit",
+    "english": "The Bringer of Death",
+    "bengali": "মৃত্যুদাতা, প্রাণ হরণ করেন",
+    "reference": ""
+  },
+  {
+    "number": 62,
+    "arabic": "ٱلْحَيُّ",
+    "transliteration": "Al-Hayy",
+    "english": "The Ever-Living",
+    "bengali": "চিরজীবিত, কখনো মরেন না",
+    "reference": "Qur'an 2:255"
+  },
+  {
+    "number": 63,
+    "arabic": "ٱلْقَيُّومُ",
+    "transliteration": "Al-Qayyum",
+    "english": "The Sustainer, the Self-Existing",
+    "bengali": "সবকিছুর ধারক, স্বয়ংনির্ভর ও চিরস্থায়ী",
+    "reference": "Qur'an 2:255"
+  },
+  {
+    "number": 64,
+    "arabic": "ٱلْوَاجِدُ",
+    "transliteration": "Al-Wajid",
+    "english": "The Ever-Finding, the Unfailing",
+    "bengali": "সবকিছু পান, কোনো অভাব বা ঘাটতি নেই",
+    "reference": ""
+  },
+  {
+    "number": 65,
+    "arabic": "ٱلْمَاجِدُ",
+    "transliteration": "Al-Majid",
+    "english": "The Illustrious, the Magnificent",
+    "bengali": "মহান, শ্রেষ্ঠত্ব ও বড়ত্বের অধিকারী",
+    "reference": ""
+  },
+  {
+    "number": 66,
+    "arabic": "ٱلْوَاحِدُ",
+    "transliteration": "Al-Wahid",
+    "english": "The One, the Unique",
+    "bengali": "এক ও অদ্বিতীয়",
+    "reference": "Qur'an 13:16"
+  },
+  {
+    "number": 67,
+    "arabic": "ٱلْأَحَدُ",
+    "transliteration": "Al-Ahad",
+    "english": "The Indivisible One",
+    "bengali": "একক, অবিভাজ্য, কোনো সমতুল্য নেই",
+    "reference": ""
+  },
+  {
+    "number": 68,
+    "arabic": "ٱلصَّمَدُ",
+    "transliteration": "As-Samad",
+    "english": "The Eternal Refuge, the Self-Sufficient",
+    "bengali": "অমুখাপেক্ষী, সবার আশ্রয়স্থল",
+    "reference": "Qur'an 112:2"
+  },
+  {
+    "number": 69,
+    "arabic": "ٱلْقَادِرُ",
+    "transliteration": "Al-Qadir",
+    "english": "The All-Powerful, the Able",
+    "bengali": "সর্বশক্তিমান, সবকিছু করতে সক্ষম",
+    "reference": "Qur'an 6:65"
+  },
+  {
+    "number": 70,
+    "arabic": "ٱلْمُقْتَدِرُ",
+    "transliteration": "Al-Muqtadir",
+    "english": "The Determiner, the Dominant",
+    "bengali": "সর্বনিয়ন্ত্রী, অপ্রতিরোধ্য ক্ষমতার অধিপতি",
+    "reference": "Qur'an 54:42"
+  },
+  {
+    "number": 71,
+    "arabic": "ٱلْمُقَدِّمُ",
+    "transliteration": "Al-Muqaddim",
+    "english": "The Expediter, He Who Brings Forward",
+    "bengali": "অগ্রগামী, যাকে ইচ্ছা আগে এগিয়ে দেন",
+    "reference": ""
+  },
+  {
+    "number": 72,
+    "arabic": "ٱلْمُؤَخِّرُ",
+    "transliteration": "Al-Mu'akhkhir",
+    "english": "The Delayer, He Who Puts Back",
+    "bengali": "বিলম্বিতকারী, যাকে ইচ্ছা পিছনে রাখেন",
+    "reference": ""
+  },
+  {
+    "number": 73,
+    "arabic": "ٱلْأَوَّلُ",
+    "transliteration": "Al-Awwal",
+    "english": "The First, the Beginningless",
+    "bengali": "প্রথম, অনাদি, যাঁর আগে কেউ নেই",
+    "reference": "Qur'an 57:3"
+  },
+  {
+    "number": 74,
+    "arabic": "ٱلْآخِرُ",
+    "transliteration": "Al-Akhir",
+    "english": "The Last, the Endless",
+    "bengali": "শেষ, অনন্ত, যাঁর পরে কেউ নেই",
+    "reference": "Qur'an 57:3"
+  },
+  {
+    "number": 75,
+    "arabic": "ٱلظَّاهِرُ",
+    "transliteration": "Az-Zahir",
+    "english": "The Manifest, the Evident",
+    "bengali": "প্রকাশ্য, সৃষ্টির মাধ্যমে স্পষ্টভাবে প্রকাশিত",
+    "reference": "Qur'an 57:3"
+  },
+  {
+    "number": 76,
+    "arabic": "ٱلْبَاطِنُ",
+    "transliteration": "Al-Batin",
+    "english": "The Hidden, the Inner",
+    "bengali": "গোপন, অন্তরের ভেতরে ও অদৃশ্যে বিদ্যমান",
+    "reference": "Qur'an 57:3"
+  },
+  {
+    "number": 77,
+    "arabic": "ٱلْوَالِي",
+    "transliteration": "Al-Wali",
+    "english": "The Patron, the Protecting Lord",
+    "bengali": "অধিপতি, কর্তৃত্ববান ও রক্ষাকারী",
+    "reference": ""
+  },
+  {
+    "number": 78,
+    "arabic": "ٱلْمُتَعَالِي",
+    "transliteration": "Al-Muta'ali",
+    "english": "The Supremely Exalted",
+    "bengali": "অত্যন্ত উচ্চ, সব কিছুর ওপরে উন্নীত",
+    "reference": "Qur'an 13:9"
+  },
+  {
+    "number": 79,
+    "arabic": "ٱلْبَرُّ",
+    "transliteration": "Al-Barr",
+    "english": "The Good, the Beneficent",
+    "bengali": "সদয়, কল্যাণকারী ও মঙ্গলদাতা",
+    "reference": "Qur'an 52:28"
+  },
+  {
+    "number": 80,
+    "arabic": "ٱلتَّوَّابُ",
+    "transliteration": "At-Tawwab",
+    "english": "The Ever-Acceptor of Repentance",
+    "bengali": "তওবা কবুলকারী, ক্ষমাপ্রবণ",
+    "reference": "Qur'an 2:128"
+  },
+  {
+    "number": 81,
+    "arabic": "ٱلْمُنْتَقِمُ",
+    "transliteration": "Al-Muntaqim",
+    "english": "The Avenger",
+    "bengali": "জুলুমের প্রতিকারকারী, অবিচারের শাস্তিদাতা",
+    "reference": ""
+  },
+  {
+    "number": 82,
+    "arabic": "ٱلْعَفُوُّ",
+    "transliteration": "Al-'Afuww",
+    "english": "The Pardoner, the Effacer of Sins",
+    "bengali": "পাপ মোচনকারী, ক্ষমা করে দেন",
+    "reference": ""
+  },
+  {
+    "number": 83,
+    "arabic": "ٱلرَّؤُوفُ",
+    "transliteration": "Ar-Ra'uf",
+    "english": "The Kind, the Compassionate",
+    "bengali": "করুণাময়, স্নেহশীল ও দয়ালু",
+    "reference": ""
+  },
+  {
+    "number": 84,
+    "arabic": "مَٰلِكُ ٱلْمُلْكِ",
+    "transliteration": "Maliku l-Mulk",
+    "english": "The Owner of All Sovereignty",
+    "bengali": "সমস্ত রাজত্বের মালিক",
+    "reference": "Qur'an 3:26"
+  },
+  {
+    "number": 85,
+    "arabic": "ذُو ٱلْجَلَٰلِ وَٱلْإِكْرَامِ",
+    "transliteration": "Dhu l-Jalali wa l-Ikram",
+    "english": "The Lord of Majesty and Honor",
+    "bengali": "মহিমা ও সম্মানের অধিপতি",
+    "reference": "Qur'an 55:27"
+  },
+  {
+    "number": 86,
+    "arabic": "ٱلْمُقْسِطُ",
+    "transliteration": "Al-Muqsit",
+    "english": "The Equitable, the Just Requiter",
+    "bengali": "ন্যায়পরায়ণ, সুবিচারকারী",
+    "reference": ""
+  },
+  {
+    "number": 87,
+    "arabic": "ٱلْجَامِعُ",
+    "transliteration": "Al-Jami'",
+    "english": "The Gatherer, the Unifier",
+    "bengali": "একত্রকারী, সবকিছু একত্রিত করেন",
+    "reference": "Qur'an 3:9"
+  },
+  {
+    "number": 88,
+    "arabic": "ٱلْغَنِيُّ",
+    "transliteration": "Al-Ghani",
+    "english": "The Rich, the Independent",
+    "bengali": "ধনবান, কারো ওপর নির্ভরশীল নন",
+    "reference": "Qur'an 47:38"
+  },
+  {
+    "number": 89,
+    "arabic": "ٱلْمُغْنِيُّ",
+    "transliteration": "Al-Mughni",
+    "english": "The Enricher, the Reliever of Need",
+    "bengali": "ধনবান করেন, অভাব দূর করেন",
+    "reference": ""
+  },
+  {
+    "number": 90,
+    "arabic": "ٱلْمَانِعُ",
+    "transliteration": "Al-Mani'",
+    "english": "The Preventer, the Defender",
+    "bengali": "বাধাদানকারী, হারাম থেকে রক্ষা করেন ও বিপদ নিবারণ করেন",
+    "reference": ""
+  },
+  {
+    "number": 91,
+    "arabic": "ٱلضَّارُ",
+    "transliteration": "Ad-Darr",
+    "english": "The Afflictor, the Harmer (by His decree)",
+    "bengali": "কষ্টদাতা, যাঁর ইচ্ছায় বিপদ বা পরীক্ষা আসে",
+    "reference": ""
+  },
+  {
+    "number": 92,
+    "arabic": "ٱلنَّافِعُ",
+    "transliteration": "An-Nafi'",
+    "english": "The Benefactor, the Source of Good",
+    "bengali": "কল্যাণদাতা, উপকার প্রদানকারী",
+    "reference": ""
+  },
+  {
+    "number": 93,
+    "arabic": "ٱلنُّورُ",
+    "transliteration": "An-Nur",
+    "english": "The Light",
+    "bengali": "নূর, আসমান-যমীনের আলোকস্বরূপ",
+    "reference": "Qur'an 24:35"
+  },
+  {
+    "number": 94,
+    "arabic": "ٱلْهَادِي",
+    "transliteration": "Al-Hadi",
+    "english": "The Guide",
+    "bengali": "পথপ্রদর্শক, সরল পথ দেখান",
+    "reference": "Qur'an 22:54"
+  },
+  {
+    "number": 95,
+    "arabic": "ٱلْبَدِيعُ",
+    "transliteration": "Al-Badi'",
+    "english": "The Incomparable Originator",
+    "bengali": "অনুপম সৃষ্টিকারী, অদ্ভুত রূপে সৃষ্টি করেন",
+    "reference": "Qur'an 2:117"
+  },
+  {
+    "number": 96,
+    "arabic": "ٱلْبَاقِي",
+    "transliteration": "Al-Baqi",
+    "english": "The Everlasting, the Immutable",
+    "bengali": "চিরস্থায়ী, অবিনশ্বর",
+    "reference": ""
+  },
+  {
+    "number": 97,
+    "arabic": "ٱلْوَارِثُ",
+    "transliteration": "Al-Warith",
+    "english": "The Heir, the Inheritor of All",
+    "bengali": "সবকিছুর উত্তরাধিকারী, সবই তাঁর কাছে ফিরে যায়",
+    "reference": "Qur'an 15:23"
+  },
+  {
+    "number": 98,
+    "arabic": "ٱلرَّشِيدُ",
+    "transliteration": "Ar-Rashid",
+    "english": "The Guide to the Right Path",
+    "bengali": "সঠিক পথে পরিচালনাকারী, বিবেকবান",
+    "reference": ""
+  },
+  {
+    "number": 99,
+    "arabic": "ٱلصَّبُورُ",
+    "transliteration": "As-Sabur",
+    "english": "The Most Patient",
+    "bengali": "অত্যন্ত ধৈর্য্যবান, তাড়াহুড়া করেন না",
+    "reference": ""
+  }
+]

@@ -1,0 +1,282 @@
+[
+  {
+    "term": "Tawhid",
+    "arabic": "التوحيد",
+    "definition": "The absolute oneness of Allah; affirming that He is the sole Creator, Lord, and worthy of worship, without any partner or equal.",
+    "bengali": "তাওহীদ: আল্লাহর একত্ববাদ; তিনি একমাত্র স্রষ্টা, পালনকর্তা ও উপাস্য, তাঁর কোনো অংশীদার বা সমতুল্য নেই—এই বিশ্বাস।",
+    "category": "Belief"
+  },
+  {
+    "term": "Iman",
+    "arabic": "الإيمان",
+    "definition": "Faith; believing in Allah, His angels, His revealed books, His messengers, the Day of Judgment, and divine decree, and expressing it with the tongue and deeds.",
+    "bengali": "ঈমান: আল্লাহ, তাঁর ফেরেশতা, কিতাব, রসূল, কিয়ামত ও তাকদীরের ওপর বিশ্বাস এবং তা দিল, জিহ্বা ও আমল দ্বারা প্রকাশ করা।",
+    "category": "Belief"
+  },
+  {
+    "term": "Islam",
+    "arabic": "الإسلام",
+    "definition": "Submission to Allah through monotheistic belief and obedience to His commands; the religion revealed to Prophet Muhammad (peace be upon him).",
+    "bengali": "ইসলাম: আল্লাহর একত্বে বিশ্বাস ও তাঁর আদেশে আত্মসমর্পণ; নবী মুহাম্মাদ (সা.)-এর ওপর অবতীর্ণ ধর্ম।",
+    "category": "Belief"
+  },
+  {
+    "term": "Ihsan",
+    "arabic": "الإحسان",
+    "definition": "Spiritual excellence; worshipping Allah as though one sees Him, and knowing that even if one does not see Him, He sees one.",
+    "bengali": "ইহসান: উত্তমতা ও আত্মিক পূর্ণতা; আল্লাহকে এমনভাবে ইবাদত করা যেন তাঁকে দেখছি, আর না দেখলেও তিনি আমাকে দেখছেন—এই উপলব্ধি।",
+    "category": "Belief"
+  },
+  {
+    "term": "Salah",
+    "arabic": "الصلاة",
+    "definition": "The prescribed Muslim prayer, performed five times daily in specific units (rak'ahs) with prescribed recitation, bowing, and prostration.",
+    "bengali": "সালাত/নামায: নির্দিষ্ট সময়ে পাঁচবার আদায়কৃত ফরজ ইবাদত, যাতে রুকু, সিজদা ও কিরাআতসহ নির্দিষ্ট রাকআত পালন করা হয়।",
+    "category": "Worship"
+  },
+  {
+    "term": "Zakah",
+    "arabic": "الزكاة",
+    "definition": "Obligatory charitable giving on qualifying wealth and assets, distributed to the needy categories specified in the Qur'an (9:60); a purification of wealth and soul.",
+    "bengali": "জাকাত: নিসাব পরিমাণ সম্পদের ওপর ফরজ দান; কুরআন ৯:৬০-এ উল্লিখিত যোগ্য লোকদের মধ্যে বণ্টন করা হয়। এতে সম্পদ ও অন্তর পবিত্র হয়।",
+    "category": "Worship"
+  },
+  {
+    "term": "Sawm",
+    "arabic": "الصوم",
+    "definition": "Fasting, especially the obligatory fast of Ramadan: abstaining from food, drink, and intimacy from dawn to sunset with the intention of worship.",
+    "bengali": "সাওম/রোজা: ইবাদতের নিয়তে ফজর থেকে মাগরিব পর্যন্ত পানাহার ও সঙ্গম থেকে বিরত থাকা; রমজানের রোজা ফরজ।",
+    "category": "Worship"
+  },
+  {
+    "term": "Hajj",
+    "arabic": "الحج",
+    "definition": "The obligatory pilgrimage to Makkah and the sacred sites of Mina, Arafat, and Muzdalifah, performed in the month of Dhul-Hijjah by those physically and financially able.",
+    "bengali": "হজ্ব: যে ব্যক্তির সামর্থ্য আছে, তার ওপর জুলহজ্জ মাসে মক্কা ও মিনা, আরাফাত, মুজদালিফায় ফরজ তীর্থযাত্রা।",
+    "category": "Worship"
+  },
+  {
+    "term": "Umrah",
+    "arabic": "العمرة",
+    "definition": "The lesser pilgrimage to Makkah, consisting of ihram, circumambulation of the Ka'bah (tawaf), walking between Safa and Marwah (sa'y), and shaving or trimming the hair.",
+    "bengali": "উমরাহ: মক্কায় সম্পাদিত নফল তীর্থযাত্রা; ইহরাম, কাবার তাওয়াফ, সাফা-মারওয়ার সা'য় ও চুল কাটা বা ছাঁটা এর প্রধান রুকন।",
+    "category": "Worship"
+  },
+  {
+    "term": "Juz",
+    "arabic": "الجزء",
+    "definition": "One of the thirty equal sections into which the Qur'an is divided for recitation, especially during Ramadan.",
+    "bengali": "জুজ: কুরআনকে পাঠের সুবিধার্থে ৩০টি সমান অংশে ভাগ করা হয়; প্রতিটি অংশ একটি জুজ।",
+    "category": "Quran"
+  },
+  {
+    "term": "Surah",
+    "arabic": "السورة",
+    "definition": "A chapter of the Qur'an; there are 114 surahs, each with a name and a specific number of verses.",
+    "bengali": "সূরা: কুরআনের অধ্যায়; কুরআনে মোট ১১৪টি সূরা রয়েছে, প্রতিটির নাম ও নির্দিষ্ট আয়াত সংখ্যা আছে।",
+    "category": "Quran"
+  },
+  {
+    "term": "Ayah",
+    "arabic": "الآية",
+    "definition": "A verse of the Qur'an; literally a 'sign' or 'miracle', referring to each unit of revelation within a surah.",
+    "bengali": "আয়াত: কুরআনের প্রতিটি পঙক্তি বা বাক্য; শাব্দিক অর্থ 'নিদর্শন'।",
+    "category": "Quran"
+  },
+  {
+    "term": "Hadith",
+    "arabic": "الحديث",
+    "definition": "A recorded report of the words, actions, or tacit approvals of Prophet Muhammad (peace be upon him), transmitted through a chain of narrators (isnad).",
+    "bengali": "হাদীস: নবী মুহাম্মাদ (সা.)-এর বাণী, কর্ম বা নীরব অনুমোদন, যা সনদ (বর্ণকগণের পরম্পরা) সহ বর্ণিত।",
+    "category": "Hadith"
+  },
+  {
+    "term": "Sunnah",
+    "arabic": "السنة",
+    "definition": "The established practice and way of Prophet Muhammad (peace be upon him), preserved through authentic hadith and serving as the second source of Islamic law after the Qur'an.",
+    "bengali": "সুন্নাহ: নবী মুহাম্মাদ (সা.)-এর অনুসৃত পথ ও আমল; সহীহ হাদীসে সংরক্ষিত এবং কুরআনের পর দ্বিতীয় আইন-উৎস।",
+    "category": "Hadith"
+  },
+  {
+    "term": "Sahih",
+    "arabic": "الصحيح",
+    "definition": "An authentic hadith whose chain is uninterrupted, whose narrators are trustworthy and accurate, and which is free from hidden defects and contradictions.",
+    "bengali": "সহীহ: এমন হাদীস যার সনদ অবিচ্ছিন্ন, বর্ণকগণ বিশ্বস্ত ও নিখুঁত এবং যাতে কোনো গোপন ত্রুটি বা বিরোধ নেই।",
+    "category": "Hadith"
+  },
+  {
+    "term": "Da'if",
+    "arabic": "الضعيف",
+    "definition": "A weak hadith whose chain or text falls short of the conditions of authenticity, such as a broken chain or an unreliable narrator; it does not establish rulings on its own.",
+    "bengali": "দা'ইফ: দুর্বল হাদীস; যার সনদ বা মতনে সহীহর শর্ত পূর্ণ হয় না (যেমন সনদ ছিন্ন বা বর্ণক অবিশ্বস্ত)।",
+    "category": "Hadith"
+  },
+  {
+    "term": "Tafsir",
+    "arabic": "التفسير",
+    "definition": "Exegesis and explanation of the Qur'an, clarifying its meanings, context, and rulings through transmitted reports, language, and reasoning.",
+    "bengali": "তাফসীর: কুরআনের অর্থ, প্রসঙ্গ ও বিধান ব্যাখ্যা করা; বর্ণিত সূত্র, ভাষা ও যুক্তির ভিত্তিতে তা হয়।",
+    "category": "Quran"
+  },
+  {
+    "term": "Qira'at",
+    "arabic": "القراءات",
+    "definition": "The recognized variant ways of reciting the Qur'an's consonantal text, all transmitted from the Prophet (peace be upon him) through authoritative masters; commonly seven canonical readings.",
+    "bengali": "কিরাআত: কুরআনের ব্যঞ্জনবর্ণ-মূল্যে বিশ্বস্ত সূত্রে প্রাপ্ত পাঠভেদ; প্রচলিত সাতটি কিরাআত বিশেষ প্রসিদ্ধ।",
+    "category": "Quran"
+  },
+  {
+    "term": "Tajweed",
+    "arabic": "التجويد",
+    "definition": "The rules of correct Qur'anic pronunciation and recitation, governing articulation points, vowel lengths, nasalization, and the meeting of consonants.",
+    "bengali": "তাজবীদ: কুরআন সঠিকভাবে উচ্চারণ ও পাঠ করার নিয়ম; উচ্চারণস্থান, হরফের মাত্রা, গুণ্ণা ও ইদগাম-ইখফা এতে শিক্ষা করা হয়।",
+    "category": "Quran"
+  },
+  {
+    "term": "Wudu",
+    "arabic": "الوضوء",
+    "definition": "Ritual ablution performed before prayer, washing the face, arms up to the elbows, wiping the head, and washing the feet up to the ankles.",
+    "bengali": "ওজু: নামাযের পূর্বে ফরজ পবিত্রতা; মুখ, হাত কনুই পর্যন্ত ধৌত করা, মাথা মসহ ও পা গোড়ালি পর্যন্ত ধৌত করা।",
+    "category": "Worship"
+  },
+  {
+    "term": "Ghusl",
+    "arabic": "الغسل",
+    "definition": "Full ritual bathing of the entire body, required for major ritual impurity (janabah), menstruation, and other specified states before prayer.",
+    "bengali": "গুসল: সমস্ত শরীর পূর্ণরূপে ধৌত করা; জনাবত, হায়জ প্রভৃতি মহা-অপবিত্রতা দূর করতে নামাযের আগে ফরজ।",
+    "category": "Worship"
+  },
+  {
+    "term": "Tayammum",
+    "arabic": "التيمم",
+    "definition": "Dry ritual purification using clean earth or dust, permitted as a substitute for wudu or ghusl when water is unavailable or harmful to use.",
+    "bengali": "তায়াম্মুম: পানি না থাকলে বা ব্যবহার ক্ষতিকর হলে পবিত্র মাটি দিয়ে ওজু বা গুসলের বিকল্প হিসেবে পবিত্রতা অর্জন।",
+    "category": "Worship"
+  },
+  {
+    "term": "Qibla",
+    "arabic": "القبلة",
+    "definition": "The direction faced during prayer: toward the Ka'bah in the Sacred Mosque at Makkah.",
+    "bengali": "কিবলা: নামাযের দিক; মক্কার মসজিদুল হারামের কাবার দিকে মুখ করে নামায পড়া হয়।",
+    "category": "Worship"
+  },
+  {
+    "term": "Adhan",
+    "arabic": "الأذان",
+    "definition": "The Islamic call to prayer, announced aloud before each of the five daily prayers, proclaiming Allah's oneness and Prophet Muhammad's messengership.",
+    "bengali": "আজান: প্রতিটি নামাযের পূর্বে উচ্চস্বরে দেওয়া আহ্বান; এতে আল্লাহর একত্ব ও নবী মুহাম্মাদ (সা.)-এর রিসালাত ঘোষণা করা হয়।",
+    "category": "Worship"
+  },
+  {
+    "term": "Iqamah",
+    "arabic": "الإقامة",
+    "definition": "The second, shorter call to prayer recited immediately before the congregational prayer begins, to signal that the prayer is about to commence.",
+    "bengali": "ইকামাত: জামাত শুরু হওয়ার ঠিক আগে আজানের চেয়ে সংক্ষিপ্ত দ্বিতীয় আহ্বান।",
+    "category": "Worship"
+  },
+  {
+    "term": "Sabr",
+    "arabic": "الصبر",
+    "definition": "Patience and steadfastness; enduring trials, obeying Allah, and refraining from sin without complaint or despair.",
+    "bengali": "সাবর: ধৈর্য ও অটলতা; বিপদে অভিযোগ না করে ও পাপ থেকে নিজেকে রেখে আল্লাহর আদেশে স্থির থাকা।",
+    "category": "Belief"
+  },
+  {
+    "term": "Shukr",
+    "arabic": "الشكر",
+    "definition": "Gratitude to Allah for His favors, expressed through the heart, tongue, and use of His blessings in obedience to Him.",
+    "bengali": "শুকর: আল্লাহর নেয়ামতের প্রতি কৃতজ্ঞতা; অন্তর, জিহ্বা ও আমল দ্বারা তাঁর অনুগ্রহ স্বীকার ও সঠিক ব্যবহার।",
+    "category": "Belief"
+  },
+  {
+    "term": "Tawakkul",
+    "arabic": "التوكل",
+    "definition": "Reliance and trust in Allah while taking the necessary practical means, believing that outcomes rest solely with Him.",
+    "bengali": "তাওয়াক্কুল: প্রয়োজনীয় ব্যবস্থা গ্রহণের পাশাপাশি সম্পূর্ণভাবে আল্লাহর ওপর ভরসা রাখা; ফলাফল তাঁরই হাতে।",
+    "category": "Belief"
+  },
+  {
+    "term": "Istighfar",
+    "arabic": "الاستغفار",
+    "definition": "Seeking Allah's forgiveness for sins and turning back to Him in repentance (tawbah).",
+    "bengali": "ইস্তিগফার: পাপের জন্য আল্লাহর ক্ষমা প্রার্থনা করা এবং তাঁর দিকে তওবা করা।",
+    "category": "Worship"
+  },
+  {
+    "term": "Du'a",
+    "arabic": "الدعاء",
+    "definition": "Supplication and calling upon Allah in humility, asking for His mercy, guidance, help, or any lawful need; described in a hadith as the essence of worship.",
+    "bengali": "দোয়া: বিনয়ের সাথে আল্লাহকে ডাকা ও তাঁর কাছে কল্যাণ, হিদায়াত বা সাহায্য চাওয়া; হাদীসে একে ইবাদতের সার কলা বলা হয়েছে।",
+    "category": "Worship"
+  },
+  {
+    "term": "Dhikr",
+    "arabic": "الذكر",
+    "definition": "Remembrance of Allah through recited phrases, prayer, or mindful reflection, performed to attain closeness to Him and tranquility of the heart.",
+    "bengali": "জিকির: আল্লাহকে স্মরণ করা—জিহ্বায়, অন্তরে বা আমলে; এতে অন্তর শান্তি ও তাঁর নৈকট্য লাভ হয়।",
+    "category": "Worship"
+  },
+  {
+    "term": "Tasbih",
+    "arabic": "التسبيح",
+    "definition": "Declaring Allah's absolute perfection and freedom from every defect, especially by saying 'Subhanallah' (Glory be to Allah).",
+    "bengali": "তাসবীহ: আল্লাহর পবিত্রতা ও সব ত্রুটি থেকে মুক্তি ঘোষণা করা; বিশেষত 'সুবহানাল্লাহ' বলা।",
+    "category": "Worship"
+  },
+  {
+    "term": "Jannah",
+    "arabic": "الجنة",
+    "definition": "Paradise; the eternal abode of reward and bliss prepared for the believers who obey Allah, described in the Qur'an as gardens beneath which rivers flow.",
+    "bengali": "জান্নাত: মুমিনদের জন্য আল্লাহর প্রস্তুত চিরকালীন নেয়ামতভবন; কুরআনে তাকে নদীবেষ্টিত উদ্যান হিসেবে বর্ণনা করা হয়েছে।",
+    "category": "Belief"
+  },
+  {
+    "term": "Jahannam",
+    "arabic": "جهنم",
+    "definition": "Hell; the abode of punishment prepared for those who persist in disbelief and evil deeds, often called the Fire (an-Nar).",
+    "bengali": "জাহান্নাম: অবিশ্বাস ও পাপে অটল থাকাদের জন্য প্রস্তুত শাস্তিভবন; কুরআনে 'আন-নার' (অগ্নি) নামেও পরিচিত।",
+    "category": "Belief"
+  },
+  {
+    "term": "Barzakh",
+    "arabic": "البرزخ",
+    "definition": "The intermediate realm between death and resurrection, in which the soul awaits the Day of Judgment; literally a 'barrier' or 'partition'.",
+    "bengali": "বারজাখ: মৃত্যু ও পুনরুত্থানের মধ্যবর্তী অবস্থা, যেখানে আত্মা কিয়ামতের অপেক্ষায় থাকে; শাব্দিক অর্থ 'বিভাজক রেখা'।",
+    "category": "Belief"
+  },
+  {
+    "term": "Ummah",
+    "arabic": "الأمة",
+    "definition": "The Muslim community or nation as a whole, united by faith; also used in the Qur'an for a people or community following a particular guidance.",
+    "bengali": "উম্মাহ: মুসলিম সম্প্রদায় বা জাতি; কুরআনে একই বিশ্বাস বা পথে চলা কোনো গোষ্ঠীকেও উম্মাহ বলা হয়।",
+    "category": "History"
+  },
+  {
+    "term": "Khalifah",
+    "arabic": "الخليفة",
+    "definition": "Caliph; the leader who succeeded Prophet Muhammad (peace be upon him) in guiding the Muslim community, beginning with Abu Bakr; also a Qur'anic term for vicegerent on earth.",
+    "bengali": "খলিফা: নবী মুহাম্মাদ (সা.)-এর পর মুসলিম উম্মাহর নেতৃত্বদানকারী (আবু বকর সহ প্রথম খলিফাগণ); কুরআনে 'পৃথিবীতে প্রতিনিধি' অর্থেও ব্যবহৃত।",
+    "category": "History"
+  },
+  {
+    "term": "Sahabah",
+    "arabic": "الصحابة",
+    "definition": "The Companions of Prophet Muhammad (peace be upon him) — those who believed in him, accompanied him, and transmitted his teachings; the primary transmitters of hadith.",
+    "bengali": "সাহাবা: নবী মুহাম্মাদ (সা.)-এর সঙ্গীগণ, যাঁরা ঈমান এনেছেন ও তাঁর সান্নিধ্যে শিক্ষা গ্রহণ করেছেন; হাদীসের প্রধান বর্ণক।",
+    "category": "History"
+  },
+  {
+    "term": "Ramadan",
+    "arabic": "رمضان",
+    "definition": "The ninth month of the Islamic lunar calendar, in which fasting is obligatory and the Qur'an was revealed, culminating in Laylat al-Qadr.",
+    "bengali": "রমজান: ইসলামি চান্দ্র বর্ষপঞ্জির নবম মাস; এই মাসে রোজা ফরজ, কুরআন অবতীর্ণ হয়েছে এবং লাইলাতুল কদ্র রয়েছে।",
+    "category": "Worship"
+  },
+  {
+    "term": "Laylat al-Qadr",
+    "arabic": "ليلة القدر",
+    "definition": "The Night of Decree, an odd night in the last ten nights of Ramadan, described in Surah al-Qadr (97) as better than a thousand months, when the Qur'an began to be revealed.",
+    "bengali": "লাইলাতুল কদ্র: রমজানের শেষ দশ রাতের কোনো একটি বিজোড় রাত; সূরা কদ্রে একে হাজার মাসের চেয়ে উত্তম বলা হয়েছে, এই রাতেই কুরআন অবতরণ শুরু হয়।",
+    "category": "Worship"
+  }
+]
