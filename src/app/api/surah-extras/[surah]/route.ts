@@ -2,6 +2,11 @@ import { getSurah } from '@/lib/data';
 import { NextResponse } from 'next/server';
 
 export const runtime = 'nodejs';
+export const dynamic = 'force-static';
+
+export function generateStaticParams() {
+  return Array.from({ length: 114 }, (_, i) => ({ surah: String(i + 1) }));
+}
 
 export async function GET(_req: Request, ctx: { params: Promise<{ surah: string }> }) {
   const s = getSurah(Number((await ctx.params).surah));

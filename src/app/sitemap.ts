@@ -2,6 +2,8 @@ import type { MetadataRoute } from 'next';
 import { getArticles, getHadiths, getQuranIndex, getQuotes, HADITH_COLLECTIONS, QUOTE_TOPICS } from '@/lib/data';
 import { absUrl } from '@/lib/seo';
 
+export const dynamic = 'force-static';
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
   const out: MetadataRoute.Sitemap = [];

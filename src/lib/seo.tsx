@@ -2,12 +2,15 @@ import type { Metadata } from 'next';
 
 export const SITE_NAME = 'Noor al-Quran';
 export const SITE_TAGLINE = 'Quran, Authentic Hadith, Duas & Islamic Knowledge — Free for Everyone';
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3200').replace(/\/$/, '');
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://asweb.bond').replace(/\/$/, '');
 export const SITE_DESCRIPTION =
   'Read the Quran online with Arabic, English and Bengali translations, word-by-word meanings, audio recitation, verified Quran quotes, authentic Hadith, Duas and Islamic articles. 100% free, no login required.';
 
 export function absUrl(path = '/'): string {
-  return `${SITE_URL}${path.startsWith('/') ? path : `/${path}`}`;
+  let p = path.startsWith('/') ? path : `/${path}`;
+  // Pages are exported as folders, so their real address ends in "/". Files (with a dot) don't.
+  if (!/[.#?]/.test(p) && !p.endsWith('/')) p += '/';
+  return `${SITE_URL}${p}`;
 }
 
 export function makeMetadata(opts: {

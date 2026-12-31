@@ -8,8 +8,7 @@ export const metadata = makeMetadata({
   path: '/search',
 });
 
-export default async function SearchPage({ searchParams }: { searchParams: Promise<{ q?: string }> }) {
-  const { q } = await searchParams;
+export default function SearchPage() {
   return <div className="mx-auto max-w-5xl px-4 py-8 sm:px-6">
     {jsonLd(breadcrumbLd([{ name: 'Search' }]))}
     <Breadcrumbs items={[{ name: 'Search' }]} />
@@ -18,6 +17,6 @@ export default async function SearchPage({ searchParams }: { searchParams: Promi
       <h1 className="mt-1 text-3xl font-extrabold sm:text-4xl">Search</h1>
       <p className="mt-2 text-sm muted">Search all 6,236 verses, curated quotes, Hadith, Duas and articles in Arabic, English or Bengali.</p>
     </header>
-    <SearchBox initial={q || ''} autoFocus />
+    <SearchBox autoFocus />
   </div>;
 }

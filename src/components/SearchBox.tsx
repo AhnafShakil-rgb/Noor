@@ -3,6 +3,7 @@
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { Search, Loader2 } from 'lucide-react';
+import type { Article, Dua, Hadith, Quote } from '@/lib/types';
 
 type Result = {
   query: string;
@@ -13,23 +14,64 @@ type Result = {
   articles: { slug: string; title: string; category: string }[];
 };
 
+type Index = {
+  quran: [number, number, string, string, string][];
+  surahNames: string[];
+  quotes: Quote[];
+  hadith: Hadith[];
+  duas: Dua[];
+  articles: Article[];
+};
+
+let indexPromise: Promise<Index> | null = null;
+function loadIndex(): Promise<Index> {
+  indexPromise ??= fetch('/api/search')
+    .then(r => { if (!r.ok) throw new Error('Search index not found'); return r.json() as Promise<Index>; })
+    .catch(e => { indexPromise = null; throw e; });
+  return indexPromise;
+}
+
+function search(index: Index, query: string): Result {
+  const q = query.toLowerCase();
+  const has = (text: string) => text.toLowerCase().includes(q);
+  const ref = q.match(/^(\d{1,3}):(\d{1,3})$/);
+  return {
+    query: q,
+    verses: index.quran
+      .filter(r => (ref && r[0] === Number(ref[1]) && r[1] === Number(ref[2])) || has(`${r[2]} ${r[3]} ${r[4]} ${r[0]}:${r[1]}`))
+      .slice(0, 40)
+      .map(r => ({ surah: r[0], ayah: r[1], ar: r[2], en: r[3], bn: r[4], surahName: index.surahNames[r[0] - 1] || '' })),
+    quotes: index.quotes.filter(x => has(`${x.arabic} ${x.translationEn} ${x.translationBn} ${x.topics.join(' ')}`)).slice(0, 12),
+    hadith: index.hadith.filter(x => has(`${x.arabic} ${x.english} ${x.bengali} ${x.collectionName}`)).slice(0, 12),
+    duas: index.duas.filter(x => has(`${x.arabic} ${x.english} ${x.bengali} ${x.titleEn} ${x.reference}`)).slice(0, 12),
+    articles: index.articles
+      .filter(x => has(`${x.title} ${x.metaDescription} ${x.category} ${x.sections.map(s => s.paragraphs?.join(' ') || '').join(' ')}`))
+      .slice(0, 10),
+  };
+}
+
 export default function SearchBox({ initial = '', autoFocus = false }: { initial?: string; autoFocus?: boolean }) {
   const [q, setQ] = useState(initial);
   const [data, setData] = useState<Result | null>(null);
   const [loading, setLoading] = useState(false);
 
   useEffect(() => {
-    if (q.trim().length < 2) { setData(null); return; }
-    const controller = new AbortController();
+    const fromUrl = new URLSearchParams(window.location.search).get('q');
+    if (fromUrl) setQ(fromUrl);
+  }, []);
+
+  useEffect(() => {
+    if (q.trim().length < 2) { setData(null); setLoading(false); return; }
+    let cancelled = false;
     const timer = setTimeout(async () => {
       setLoading(true);
       try {
-        const res = await fetch(`/api/search?q=${encodeURIComponent(q.trim())}`, { signal: controller.signal });
-        setData(await res.json());
-      } catch { /* aborted */ }
-      finally { setLoading(false); }
+        const index = await loadIndex();
+        if (!cancelled) setData(search(index, q.trim()));
+      } catch { /* index could not be loaded; the next keystroke retries */ }
+      finally { if (!cancelled) setLoading(false); }
     }, 250);
-    return () => { clearTimeout(timer); controller.abort(); };
+    return () => { cancelled = true; clearTimeout(timer); };
   }, [q]);
 
   const total = data ? data.verses.length + data.quotes.length + data.hadith.length + data.duas.length + data.articles.length : 0;
